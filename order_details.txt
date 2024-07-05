@@ -1,0 +1,40 @@
+Order Type: Student
+Order ID: 1
+Customer ID: 1234
+Order Status: 0
+Total Price: 350
+Items Ordered:
+Item ID: 3
+
+Order Type: Student
+Order ID: 1
+Customer ID: 1234
+Order Status: 0
+Total Price: 350
+Items Ordered:
+Item ID: 3
+
+Order Type: Non-Faculty
+Order ID: 1
+Customer ID: 1234
+Order Status: 0
+Total Price: 450
+Items Ordered:
+Item ID: 3
+
+Order Type: Student
+Order ID: 1
+Customer ID: 1234
+Order Status: 0
+Total Price: 300
+Items Ordered:
+Item ID: 5
+
+Order Type: Non-Faculty
+Order ID: 1
+Customer ID: 1234
+Order Status: 0
+Total Price: 450
+Items Ordered:
+Item ID: 3
+

@@ -1,0 +1,18 @@
+Rating ID: 1
+Menu Item ID: 4
+Customer ID: 1234
+Score: 7
+Comment: Very juicy
+
+Rating ID: 2
+Menu Item ID: 5
+Customer ID: 4321
+Score: 7
+Comment: So delicious
+
+Rating ID: 58
+Menu Item ID: 23
+Customer ID: 1234
+Score: 7
+Comment: tastyy
+

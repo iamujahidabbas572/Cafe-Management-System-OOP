@@ -1,0 +1,46 @@
+
+FIRST MENU
+1, Fries, Crispy, 250, 15
+2, Biryani, Homemade, 350, 20
+3, Redbull, Cold, 450, 20
+4, Ice-cream, Magnum, 150, 20
+FIRST MENU
+1, Fries, Crispy, 250, 15
+2, Biryani, Homemade, 350, 20
+3, Redbull, Cold, 450, 20
+4, Ice-cream, Magnum, 150, 20
+FIRST MENU
+1, Fries, Crispy, 250, 15
+2, Biryani, Homemade, 350, 20
+3, Redbull, Cold, 450, 20
+4, Ice-cream, Magnum, 150, 20
+FIRST MENU
+1, Fries, Crispy, 250, 15
+2, Biryani, Homemade, 350, 20
+3, Redbull, Cold, 450, 20
+4, Ice-cream, Magnum, 150, 20
+FIRST MENU
+1, Fries, Crispy, 250, 15
+2, Biryani, Homemade, 350, 20
+3, Redbull, Cold, 450, 20
+4, Ice-cream, Magnum, 150, 20
+FIRST MENU
+1, Fries, Crispy, 250, 15
+2, Biryani, Homemade, 350, 20
+3, Redbull, Cold, 450, 20
+4, Ice-cream, Magnum, 150, 20
+FIRST MENU
+1, Fries, Crispy, 250, 15
+2, Biryani, Homemade, 350, 20
+3, Redbull, Cold, 450, 20
+4, Ice-cream, Magnum, 150, 20
+FIRST MENU
+1, Fries, Crispy, 250, 15
+2, Biryani, Homemade, 350, 20
+3, Redbull, Cold, 450, 20
+4, Ice-cream, Magnum, 150, 20
+FIRST MENU
+1, Fries, Crispy, 250, 15
+2, Biryani, Homemade, 350, 20
+3, Redbull, Cold, 450, 20
+4, Ice-cream, Magnum, 150, 20
